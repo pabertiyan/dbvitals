@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+  <title id="title">DBVitals</title>
+  <desc id="desc">Database health diagnostics with clear, read-only signals.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset=".58" stop-color="#111d34"/>
+      <stop offset="1" stop-color="#102b38"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#59e3ba"/>
+      <stop offset="1" stop-color="#5bbcf5"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2b43"/>
+      <stop offset="1" stop-color="#142238"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#35c9ab" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#35c9ab" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="460" rx="28" fill="url(#bg)"/>
+  <circle cx="1410" cy="45" r="370" fill="url(#glow)"/>
+  <path d="M0 390C260 340 370 470 720 422s590-22 880-95" fill="none" stroke="#91a9c5" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M0 422C310 360 423 492 770 446s565-8 830-74" fill="none" stroke="#91a9c5" stroke-opacity=".06" stroke-width="2"/>
+
+  <g transform="translate(86 72)">
+    <rect width="48" height="48" rx="15" fill="#183b46" stroke="#59e3ba" stroke-opacity=".42"/>
+    <path d="M11 17c0-4 8-7 13-7s13 3 13 7-8 7-13 7-13-3-13-7Zm0 0v9c0 4 8 7 13 7s13-3 13-7v-9m-26 9v9c0 4 8 7 13 7s13-3 13-7v-9" fill="none" stroke="#72eac7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="38" cy="37" r="5" fill="#59e3ba"/>
+  </g>
+  <text x="151" y="104" fill="#c0d0df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">DATABASE HEALTH · READ-ONLY DIAGNOSTICS</text>
+
+  <text x="86" y="229" fill="#f3f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="86" font-weight="760" letter-spacing="-4">DBVitals</text>
+  <text x="91" y="281" fill="#b8c8d8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="450">A clearer view of what your database is doing.</text>
+  <g transform="translate(91 322)">
+    <rect width="145" height="36" rx="18" fill="#162f3b" stroke="#59e3ba" stroke-opacity=".35"/>
+    <circle cx="19" cy="18" r="5" fill="#59e3ba"/>
+    <text x="34" y="23" fill="#c4eee1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="750" letter-spacing="1.2">POSTGRESQL</text>
+    <rect x="157" width="118" height="36" rx="18" fill="#19283c" stroke="#7890ad" stroke-opacity=".35"/>
+    <text x="178" y="23" fill="#c5d2df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">CLI TOOL</text>
+  </g>
+
+  <g transform="translate(905 73)">
+    <rect width="600" height="314" rx="22" fill="url(#card)" stroke="#9bb2cc" stroke-opacity=".22"/>
+    <text x="30" y="42" fill="#d8e4ef" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.6">DATABASE SNAPSHOT</text>
+    <rect x="458" y="22" width="111" height="30" rx="15" fill="#173d3a"/>
+    <circle cx="477" cy="37" r="4" fill="#59e3ba"/>
+    <text x="489" y="41" fill="#9ce8cf" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="750" letter-spacing="1">READ ONLY</text>
+    <path d="M30 65h540" stroke="#a9bdd0" stroke-opacity=".12"/>
+
+    <g transform="translate(30 86)">
+      <rect width="164" height="77" rx="13" fill="#192a40" stroke="#8298b4" stroke-opacity=".15"/>
+      <text x="15" y="25" fill="#99adc2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="650">CONNECTIONS</text>
+      <text x="15" y="57" fill="#f2f7fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">42 <tspan fill="#71869d" font-size="15" font-weight="500">/ 100</tspan></text>
+      <rect x="15" y="66" width="132" height="4" rx="2" fill="#304158"/><rect x="15" y="66" width="55" height="4" rx="2" fill="url(#pulse)"/>
+    </g>
+    <g transform="translate(212 86)">
+      <rect width="164" height="77" rx="13" fill="#192a40" stroke="#8298b4" stroke-opacity=".15"/>
+      <text x="15" y="25" fill="#99adc2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="650">LOCK WAITS</text>
+      <text x="15" y="57" fill="#f2f7fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">03</text>
+      <circle cx="139" cy="49" r="8" fill="#482f2b"/><circle cx="139" cy="49" r="3" fill="#ffb36b"/>
+    </g>
+    <g transform="translate(394 86)">
+      <rect width="176" height="77" rx="13" fill="#192a40" stroke="#8298b4" stroke-opacity=".15"/>
+      <text x="15" y="25" fill="#99adc2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="650">INDEX REVIEW</text>
+      <text x="15" y="57" fill="#f2f7fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">12</text>
+      <path d="M126 56l9-10 8 5 13-19" fill="none" stroke="#65d9bc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g transform="translate(30 187)">
+      <text x="0" y="16" fill="#d8e4ef" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">ACTIVITY</text>
+      <text x="570" y="16" text-anchor="end" fill="#8195ab" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">CURRENT SNAPSHOT</text>
+      <path d="M0 106h540" stroke="#9bb2cc" stroke-opacity=".13"/>
+      <path d="M0 77h540M0 48h540" stroke="#9bb2cc" stroke-opacity=".08" stroke-dasharray="4 7"/>
+      <path d="M0 92 42 86 80 94 118 56 154 70 198 63 238 77 281 44 322 57 360 49 402 67 443 32 485 45 540 26" fill="none" stroke="url(#pulse)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="443" cy="32" r="5" fill="#67e2c3" stroke="#173247" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
